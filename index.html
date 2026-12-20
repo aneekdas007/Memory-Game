@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<link rel="stylesheet" type="text/css" href="style.css">
+	<title>Memory Game</title>
+</head>
+<body>
+	<div class="notifyBox hidden" id="notifyBox">
+		<div id="notifyText">You Won!</div>
+		<div class="notifyScores">
+			Your Time - <span id="notifyTime"></span>
+			<br>
+			Best Time - <span id="notifyBestTime"></span>
+		</div>
+		<button id="replay" class="start">Replay!</button>
+	</div>
+	<div class="introBox" id="introBox">
+		<img src="images/logo.png" class="logo">
+		<div class="instruction"><span class="arrowKeys">Click</span> and Reveal!</div>
+		<button class="start" id="start">Play!</button>
+	</div>
+
+	<main id="playArea" class="hidden">
+		<div class="cardsArea" id="cardsArea">
+			<div class="card front">
+				<div class="face front">
+					<img src="images/back.png" class="img frontImg">
+				</div>
+				<div class="face back">
+					<img src="images/back.png" class="img">
+				</div>
+			</div>
+		</div>
+
+		<div class="time" id="timerArea">
+			<div id="min">00</div> : <div id="sec">00</div>
+		</div>
+	</main>
+
+	<script type="text/javascript" src="script.js"></script>
+</body>
+</html>
