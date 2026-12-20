@@ -4,7 +4,7 @@ A browser-based memory matching game built using **HTML, CSS, and JavaScript**. 
 
 ## 🎮 Live Demo
 
-[Play Memory Game](https://YOUR-VERCEL-LINK.vercel.app/)
+[Play Memory Game](https://memory-game-zeta-murex.vercel.app/)
 
 ## ✨ Features
 
@@ -79,7 +79,7 @@ Memory-Game/
 
 The project can be deployed using **Vercel**.
 
-[View Live Project](https://YOUR-VERCEL-LINK.vercel.app/)
+[View Live Project](https://memory-game-zeta-murex.vercel.app/)
 
 ---
 
